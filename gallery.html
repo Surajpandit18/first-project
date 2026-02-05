@@ -1,0 +1,289 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALL EVENT MANAGEMENT</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://ionic.io/ionicons">
+
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #1b1b1b, #333);
+        color: white;
+    }
+
+    h1 {
+        text-align: center;
+        margin-top: 30px;
+        color: #ffcd3c;
+        font-size: 42px;
+    }
+
+    .gallery-container {
+        width: 90%;
+        max-width: 1300px;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .photo-box {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        cursor: pointer;
+        border: 2px solid rgba(255,255,255,0.1);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+        transition: 0.3s;
+    }
+
+    .photo-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: 0.3s ease;
+    }
+
+    .photo-box:hover img {
+        transform: scale(1.15);
+        filter: brightness(80%);
+    }
+
+    .caption {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        padding: 15px;
+        background: rgba(0,0,0,0.5);
+        color: #ffcd3c;
+        font-weight: bold;
+        font-size: 18px;
+        text-align: center;
+        opacity: 0;
+        transition: .3s;
+    }
+
+    .photo-box:hover .caption {
+        opacity: 1;
+    }
+</style>
+</head>
+ <body> 
+  <header>
+  
+  <div class="logo">
+    <img src="c:\Users\Prayag Pandit\OneDrive\Desktop\surya\image.png" alt="all in one management ">
+    <div class="tittle">
+   ALL IN ONE EVENTS MANAGEMENT!
+    </div>
+  </div> 
+  <nav>
+    <a class="home tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\hello.html">Home</a>
+    <a class="gallery tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\gallery.htm" >Gallery</a>
+    <a class="contact tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\contact.html">Contact us</a>
+    <a class="about tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\About.html">About us</a>
+     <button id="login-btn">Login</button> 
+
+     <div class="mini-auth-box" id="auth-box">
+  <div class="close-btn" id="close-btn">&times;</div>
+  
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="login">Login</button>
+    <button class="tab-btn" data-tab="signup">Signup</button>
+  </div>
+<div class="tab-content active" id="login">
+    <form>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <div class="tab-content" id="signup">
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Signup</button>
+    </form>
+  </div>
+</div>
+
+  </nav>
+  </header>
+   <div class="hero-section">
+      <div class="hero-img">
+        <p>You are on event management.com. You can also celebrate Birthday,Wedding,Anniversery party for booking.<br>
+             Event provides you access to a wide rande of service and supplied all at your fingertips.. </p>
+      </div>
+</div>
+
+<h1>Our Event Gallery</h1>
+
+<div class="gallery-container">
+
+    <!-- Existing Photos -->
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/169190/pexels-photo-169190.jpeg">
+        <div class="caption">Wedding Event</div>
+    </div>
+    
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/1190298/pexels-photo-1190298.jpeg">
+        <div class="caption">Concert / DJ Night</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg">
+        <div class="caption">Corporate Event</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg">
+        <div class="caption">Birthday Party</div>
+    </div>
+
+    <!-- More Photos Added -->
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg">
+        <div class="caption">LED Stage Setup</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/1444442/pexels-photo-1444442.jpeg">
+        <div class="caption">Wedding Decoration</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/230627/pexels-photo-230627.jpeg">
+        <div class="caption">Corporate Seminar</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/167445/pexels-photo-167445.jpeg">
+        <div class="caption">Outdoor Concert</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/587741/pexels-photo-587741.jpeg">
+        <div class="caption">Wedding Lights</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/1763072/pexels-photo-1763072.jpeg">
+        <div class="caption">Catering Setup</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/167538/pexels-photo-167538.jpeg">
+        <div class="caption">Stage Lighting</div>
+    </div>
+
+    <div class="photo-box">
+        <img src="https://images.pexels.com/photos/185030/pexels-photo-185030.jpeg">
+        <div class="caption">Festival Event</div>
+    </div>
+
+</div>
+
+
+
+       <footer class="footer">
+    <div id="footer-containt">
+     <div class="footer-area">
+      <div class="f-footer key">
+<h2>About</h2>
+<li>
+<p>Welcome to All In One Event Management, your trusted <br>
+  partner in planning unforgettable celebrations.<br>
+We specialize in organizing beautifully designed and <br>
+well-managed events that turn your special moments into lasting memories.<br>
+</p></li>
+      </div>
+ <div class="f-sevice key">
+  <h2>Service</h2>
+  <ul>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+     <a href="#"> Birthday Management</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">wedding Management </a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Anniversary Management</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Theme Decoration</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Corporate Events</a>
+    </li>
+  </ul>
+ </div>
+ <div class="f-address key">
+  <h2>Have a Question?</h2>
+  <address>
+    <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span> Jharkhand,India
+        
+      </p>
+    </div>
+     <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span>
+        <a href="tell:+91-9334870675">+91-9334870675</a>
+      </p>
+    </div>
+     <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span>
+        <a href="mailto:dk9835873002@gmail.com">dk9835873002@gmail.com</a>
+      </p>
+    </div>
+  </address>
+ 
+ </div>
+</div>
+  </footer>
+
+
+
+       <script>
+const authBox = document.getElementById('auth-box');
+const loginBtn = document.getElementById('login-btn');
+const closeBtn = document.getElementById('close-btn');
+const tabBtns = document.querySelectorAll('.tab-btn');
+const tabContents = document.querySelectorAll('.tab-content');
+
+loginBtn.addEventListener('click', () => { authBox.style.display='block'; });
+closeBtn.addEventListener('click', () => { authBox.style.display='none'; });
+
+tabBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    tabBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.getAttribute('data-tab');
+    tabContents.forEach(tc=>{ tc.classList.remove('active'); if(tc.id===target) tc.classList.add('active'); });
+  });
+});
+
+// Click outside closes popup
+window.addEventListener('click',(e)=>{ if(e.target==authBox){ authBox.style.display='none'; } });
+</script>
+
+    </body>
+
+</html>

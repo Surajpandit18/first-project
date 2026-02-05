@@ -1,0 +1,349 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALL EVENT MANAGEMENT</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://ionic.io/ionicons">
+</head>
+ <body> 
+  <header>
+  
+  <div class="logo">
+    <img src="c:\Users\Prayag Pandit\OneDrive\Desktop\surya\image.png" alt="all in one management ">
+    <div class="tittle">
+   ALL IN ONE EVENTS MANAGEMENT!
+    </div>
+  </div> 
+  <nav>
+    <a class="home tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\hello.html">Home</a>
+    <a class="gallery tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\gallery.htm" >Gallery</a>
+    <a class="contact tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\contact.html">Contact us</a>
+    <a class="about tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\About.html">About us</a>
+     <button id="login-btn">Login</button> 
+
+     <div class="mini-auth-box" id="auth-box">
+  <div class="close-btn" id="close-btn">&times;</div>
+  
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="login">Login</button>
+    <button class="tab-btn" data-tab="signup">Signup</button>
+  </div>
+<div class="tab-content active" id="login">
+    <form>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <div class="tab-content" id="signup">
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Signup</button>
+    </form>
+  </div>
+</div>
+
+  </nav>
+  </header>
+   <div class="hero-section">
+      <div class="hero-img">
+        <p>You are on event management.com. You can also celebrate Birthday,Wedding,Anniversery party for booking.<br>
+             Event provides you access to a wide rande of service and supplied all at your fingertips.. </p>
+      </div>
+</div>
+
+<main>
+
+
+  <style>
+    /* Background */
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #1a1a1a, #333);
+        color: #fff;
+    }
+
+    /* Main Box */
+    .contact-container {
+        width: 80%;
+        max-width: 1100px;
+        margin: 50px auto;
+        display: flex;
+        gap: 40px;
+        padding: 40px;
+        background: rgba(255,255,255,0.06);
+        border-radius: 20px;
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255,255,255,0.15);
+        box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+    }
+
+    /* Left side */
+    .contact-info {
+        flex: 1;
+        padding-right: 20px;
+    }
+
+    .contact-info h2 {
+        font-size: 35px;
+        color: #ffcd3c;
+    }
+
+    .tagline {
+        font-size: 16px;
+        opacity: 0.8;
+        margin-bottom: 25px;
+    }
+
+    /* Event icons section */
+    .event-icons {
+        display: flex;
+        gap: 18px;
+        margin: 20px 0;
+    }
+
+    .event-icons div {
+        background: rgba(255,255,255,0.1);
+        padding: 18px;
+        border-radius: 12px;
+        font-size: 32px;
+        transition: .3s;
+        border: 1px solid transparent;
+    }
+
+    .event-icons div:hover {
+        background: rgba(255,255,255,0.2);
+        transform: scale(1.15);
+        border-color: #ffcd3c;
+    }
+
+    .info-box p {
+        margin: 12px 0;
+    }
+
+    .info-box i {
+        margin-right: 10px;
+        color: #ffcd3c;
+        font-size: 20px;
+    }
+
+    /* Form */
+    .contact-form {
+        flex: 1.3;
+    }
+
+    .contact-form h3 {
+        font-size: 26px;
+        margin-bottom: 25px;
+        color: #ffcd3c;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        padding: 15px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 8px;
+        border: 1px solid transparent;
+        color: white;
+        font-size: 16px;
+        outline: none;
+        transition: .3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+        background: rgba(255,255,255,0.2);
+        border-color: #ffcd3c;
+        transform: scale(1.03);
+    }
+
+    textarea {
+        height: 150px;
+        resize: none;
+    }
+
+    .submit-btn {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+        border: none;
+        background: linear-gradient(135deg, #ffcd3c, #ffec9c);
+        color: #000;
+        font-weight: bold;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: .3s;
+    }
+
+    .submit-btn:hover {
+        transform: scale(1.06);
+        box-shadow: 0 5px 20px rgba(255,205,60,0.5);
+    }
+
+    /* Responsive */
+    @media (max-width: 830px) {
+        .contact-container {
+            flex-direction: column;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="contact-container">
+
+    <!-- LEFT SIDE -->
+    <div class="contact-info">
+        <h2>Contact Us</h2>
+        <p class="tagline">Book us for concerts, weddings, corporate events, exhibitions & more!</p>
+
+        <!-- EVENT THEME ICONS -->
+        <div class="event-icons">
+            <div title="Live Music">🎤</div>
+            <div title="Celebrations">🎉</div>
+            <div title="Event Tents">🎪</div>
+            <div title="DJ & Sound">🎧</div>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="info-box">
+            <p><i>📍</i> all event, jharkhand, India</p>
+            <p><i>📞</i> +91 9021536671</p>
+            <p><i>📧</i> dk9835873002@gmail.com</p>
+            <p><i>🌐</i> www.eventmanager.com</p>
+        </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="contact-form">
+        <h3>Send Us a Message</h3>
+
+        <form action="#" method="post">
+            <div class="form-group">
+                <input type="text" placeholder="Your Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" placeholder="Your Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <input type="text" placeholder="Event Type (Wedding, Concert, Corporate…)" required>
+            </div>
+
+            <div class="form-group">
+                <textarea placeholder="Tell us about your event..." required></textarea>
+            </div>
+
+            <button class="submit-btn">Send Message</button>
+        </form>
+    </div>
+
+</div>
+</main>
+
+
+
+       <footer class="footer">
+    <div id="footer-containt">
+     <div class="footer-area">
+      <div class="f-footer key">
+<h2>About</h2>
+<li>
+<p>Welcome to All In One Event Management, your trusted <br>
+  partner in planning unforgettable celebrations.<br>
+We specialize in organizing beautifully designed and <br>
+well-managed events that turn your special moments into lasting memories.<br>
+</p></li>
+      </div>
+ <div class="f-sevice key">
+  <h2>Service</h2>
+  <ul>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+     <a href="#"> Birthday Management</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">wedding Management </a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Anniversary Management</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Theme Decoration</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Corporate Events</a>
+    </li>
+  </ul>
+ </div>
+ <div class="f-address key">
+  <h2>Have a Question?</h2>
+  <address>
+    <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span> Jharkhand,India
+        
+      </p>
+    </div>
+     <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span>
+        <a href="tell:+91-9334870675">+91-9334870675</a>
+      </p>
+    </div>
+     <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span>
+        <a href="mailto:dk9835873002@gmail.com">dk9835873002@gmail.com</a>
+      </p>
+    </div>
+  </address>
+ 
+ </div>
+</div>
+  </footer>
+
+
+  
+       <script>
+const authBox = document.getElementById('auth-box');
+const loginBtn = document.getElementById('login-btn');
+const closeBtn = document.getElementById('close-btn');
+const tabBtns = document.querySelectorAll('.tab-btn');
+const tabContents = document.querySelectorAll('.tab-content');
+
+loginBtn.addEventListener('click', () => { authBox.style.display='block'; });
+closeBtn.addEventListener('click', () => { authBox.style.display='none'; });
+
+tabBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    tabBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.getAttribute('data-tab');
+    tabContents.forEach(tc=>{ tc.classList.remove('active'); if(tc.id===target) tc.classList.add('active'); });
+  });
+});
+
+// Click outside closes popup
+window.addEventListener('click',(e)=>{ if(e.target==authBox){ authBox.style.display='none'; } });
+</script>
+
+    </body>
+    </html>

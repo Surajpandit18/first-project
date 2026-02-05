@@ -1,0 +1,260 @@
+/* Reset default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header styling */
+header {
+  background-color: #1e1e2f;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Logo and Title */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+.tittle {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #333;
+  border-radius: 5px;
+}
+
+/* Login Button (Call to Action) */
+.cta {
+  background-color: #ff6600;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.cta:hover {
+  background-color: #e65c00;
+  border: 1.5px solid white;
+}
+
+/* Main section image */
+main img {
+  display: block;
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+.tab:hover{
+  border: 1.5px solid white;
+}
+
+.hero-section{
+  /* border: 2px solid black; */
+  height: 500px;
+  background-image: url("event_image.png");
+  background-size: cover;
+  margin-top: 5px;
+  display:flex;
+  justify-content: center;
+  text-align: center;
+  align-items: flex-end;
+}
+.hero-img{
+  background-color: #ede2e2;
+  height: 40px;
+  width: 90%;
+  text-align: center;
+  border-radius: 20px;
+  font-size: 15px;
+  margin-bottom: 35px;
+}
+.img-containt{
+  background-color: rgb(124, 148, 201);
+  height: 100%;
+  
+  
+}
+ .first-row{
+height: 400px;
+display:flex;
+justify-content: space-evenly;
+
+
+} 
+.box:hover{
+    transform: scale(1.02);
+    
+
+}
+.box{
+
+  height: 400px; 
+  width: 30%;
+  background-color: #f4f4f4;
+  margin-top: 15px;
+}
+.first-img{
+background-image:url("image2.png") ;
+background-size: cover;
+height: 350px;
+padding: 30px 0px 25px;
+}
+.containt-area{
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.second-row{
+  height: 400px;
+display:flex;
+justify-content: space-evenly;
+margin-top: 15px;
+}
+.third-row{
+    height: 400px;
+display:flex;
+justify-content: space-evenly;
+margin-top: 15px;
+}
+.second-img{
+  background-image: url("events-image3.jpg");
+  height: 350px;
+  background-size: cover;
+}
+.third-img{
+  background-image: url("event-img5.webp");
+  height: 350px;
+  background-size: cover;
+}
+.fourth-row{
+     height: 400px;
+display:flex;
+justify-content: space-evenly;
+margin-top: 15px;
+}
+.fifth-row{
+      height: 400px;
+display:flex;
+justify-content: space-evenly;
+margin-top: 15px;
+}
+.six-img{
+  background-image: url("birthday3");
+  height: 350px;
+  background-size: cover;
+}
+.eight-img{
+  background-image: url("birthday2");
+  height: 350px;
+  background-size: cover;
+}
+.twelve-img{
+  background-image: url("birthday4");
+  height: 350px;
+  background-size: cover;
+}
+.fourteen-img{
+  background-image: url("birthday5");
+    height: 350px;
+    background-size: cover;
+}  
+.fifth-img{
+  background-image: url("wedding2");
+    height: 350px;
+    background-size: cover;
+  
+}
+.nine-img{
+background-image: url("wedding3");
+    height: 350px;
+    background-size: cover
+}
+.ten-img{
+  background-image: url("wedding4");
+    height: 350px;
+    background-size: cover
+}
+.fifteen-img{
+   background-image: url("event-img5.webp");
+    height: 350px;
+    background-size: cover;
+}
+.four-img{
+  background-image: url("anniversary4");
+    height: 350px;
+   background-image: cover;
+}
+.seven-img{
+  background-image: url("anniversary5");
+    height: 350px;
+   background-image: cover;
+}
+.eleven-img{
+   background-image: url("anniversary4");
+    height: 350px;
+   background-image: cover;
+}
+.thirteen-img{
+   background-image: url("anniversary3");
+    height: 350px;
+   background-image: cover;
+}
+
+#footer-containt{
+    background-color: #333;
+
+
+}
+.footer-area{
+    display: flex;
+    color: #f4f4f4;
+    justify-content: space-evenly;
+    display: flex;
+
+}
+a{
+    color: #1b66ac;
+    text-decoration: none;
+}
+.key{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}

@@ -1,0 +1,318 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALL EVENT MANAGEMENT</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://ionic.io/ionicons">
+
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #1f1f1f, #3c3c3c);
+        color: #fff;
+    }
+
+    .about-container {
+        width: 85%;
+        max-width: 1200px;
+        margin: 50px auto;
+        padding: 40px;
+        background: rgba(255,255,255,0.08);
+        border-radius: 20px;
+        backdrop-filter: blur(15px);
+        border: 1px solid rgba(255,255,255,0.15);
+        box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 40px;
+        color: #ffcd3c;
+        margin-bottom: 10px;
+    }
+
+    .tagline {
+        text-align: center;
+        opacity: 0.8;
+        margin-bottom: 40px;
+        font-size: 18px;
+    }
+
+    /* MAIN CONTENT GRID */
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .about-text {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    /* EVENT ICONS BOXES */
+    .icon-boxes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .icon-card {
+        padding: 25px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 12px;
+        border: 1px solid transparent;
+        text-align: center;
+        transition: .3s;
+    }
+
+    .icon-card:hover {
+        transform: scale(1.06);
+        border-color: #ffcd3c;
+        background: rgba(255,255,255,0.2);
+    }
+
+    .icon-card span {
+        font-size: 45px;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .icon-card h3 {
+        font-size: 20px;
+        margin: 0;
+        color: #ffcd3c;
+    }
+
+    /* WHY CHOOSE US SECTION */
+    .whyus {
+        margin-top: 40px;
+    }
+
+    .whyus h2 {
+        color: #ffcd3c;
+        margin-bottom: 15px;
+    }
+
+    .why-list li {
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 850px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+ <body> 
+  <header>
+  
+  <div class="logo">
+    <img src="c:\Users\Prayag Pandit\OneDrive\Desktop\surya\image.png" alt="all in one management ">
+    <div class="tittle">
+   ALL IN ONE EVENTS MANAGEMENT!
+    </div>
+  </div> 
+  <nav>
+    <a class="home tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\hello.html">Home</a>
+    <a class="gallery tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\gallery.htm" >Gallery</a>
+    <a class="contact tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\contact.html">Contact us</a>
+    <a class="about tab" href="C:\Users\Prayag Pandit\OneDrive\Desktop\surya\About.html">About us</a>
+     <button id="login-btn">Login</button> 
+
+     <div class="mini-auth-box" id="auth-box">
+  <div class="close-btn" id="close-btn">&times;</div>
+  
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="login">Login</button>
+    <button class="tab-btn" data-tab="signup">Signup</button>
+  </div>
+<div class="tab-content active" id="login">
+    <form>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <div class="tab-content" id="signup">
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Signup</button>
+    </form>
+  </div>
+</div>
+
+  </nav>
+  </header>
+   <div class="hero-section">
+      <div class="hero-img">
+        <p>You are on event management.com. You can also celebrate Birthday,Wedding,Anniversery party for booking.<br>
+             Event provides you access to a wide rande of service and supplied all at your fingertips.. </p>
+      </div>
+</div>
+
+<div class="about-container">
+
+    <h1>About Us</h1>
+    <p class="tagline">All-in-One Event Management — Weddings, Corporate, Concerts, Parties & More</p>
+
+    <div class="about-grid">
+
+        <!-- LEFT SIDE TEXT -->
+        <div class="about-text">
+            <p>
+                हम एक leading All-in-One Event Management Company हैं जो आपके हर इवेंट को बेहतरीन planning,
+                creative designs और perfect execution के साथ memorable experience में बदलती है।
+            </p>
+
+            <p>
+                Weddings से लेकर Corporate Seminars, Concerts, Birthday Parties, Festivals, Exhibitions और Private Events तक—
+                हम A-to-Z management solutions प्रदान करते हैं।
+            </p>
+
+            <p>
+                हमारा vision है हर client को एक stress-free, well-organized और premium-quality event experience देना।
+                हमारी experienced team creativity, dedication और professionalism के साथ काम करती है।
+            </p>
+        </div>
+
+        <!-- RIGHT SIDE EVENT ICONS -->
+        <div class="icon-boxes">
+            <div class="icon-card">
+                <span>🎉</span>
+                <h3>Wedding & Parties</h3>
+            </div>
+            <div class="icon-card">
+                <span>🎧</span>
+                <h3>Concerts & DJ Nights</h3>
+            </div>
+            <div class="icon-card">
+                <span>🏢</span>
+                <h3>Corporate Events</h3>
+            </div>
+            <div class="icon-card">
+                <span>🎪</span>
+                <h3>Exhibitions & Festivals</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- WHY CHOOSE US -->
+    <div class="whyus">
+        <h2>Why Choose Us?</h2>
+        <ul class="why-list">
+            <li>✔ Experienced & Creative Team</li>
+            <li>✔ 100% Customized Event Planning</li>
+            <li>✔ Budget-Friendly with Premium Quality</li>
+            <li>✔ On-time Execution & Zero Stress</li>
+            <li>✔ Full A-to-Z Management (Decor, Stage, Sound, Catering, Photo/Video)</li>
+            <li>✔ Modern Tech: LED Walls, Special Effects, Lighting System</li>
+        </ul>
+    </div>
+
+</div>
+
+
+       <footer class="footer">
+    <div id="footer-containt">
+     <div class="footer-area">
+      <div class="f-footer key">
+<h2>About</h2>
+<li>
+<p>Welcome to All In One Event Management, your trusted <br>
+  partner in planning unforgettable celebrations.<br>
+We specialize in organizing beautifully designed and <br>
+well-managed events that turn your special moments into lasting memories.<br>
+</p></li>
+      </div>
+ <div class="f-sevice key">
+  <h2>Service</h2>
+  <ul>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+     <a href="#"> Birthday Management</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">wedding Management </a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Anniversary Management</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Theme Decoration</a>
+    </li>
+    <li>
+      <span><ion-icon name="arrow-redo-sharp"></ion-icon>></span>
+<a href="#">Corporate Events</a>
+    </li>
+  </ul>
+ </div>
+ <div class="f-address key">
+  <h2>Have a Question?</h2>
+  <address>
+    <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span> Jharkhand,India
+        
+      </p>
+    </div>
+     <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span>
+        <a href="tell:+91-9334870675">+91-9334870675</a>
+      </p>
+    </div>
+     <div>
+      <p>
+        <span> <ion-icon name="location-sharp"></ion-icon>></span>
+        <a href="mailto:dk9835873002@gmail.com">dk9835873002@gmail.com</a>
+      </p>
+    </div>
+  </address>
+ 
+ </div>
+</div>
+  </footer>
+
+
+
+       <script>
+const authBox = document.getElementById('auth-box');
+const loginBtn = document.getElementById('login-btn');
+const closeBtn = document.getElementById('close-btn');
+const tabBtns = document.querySelectorAll('.tab-btn');
+const tabContents = document.querySelectorAll('.tab-content');
+
+loginBtn.addEventListener('click', () => { authBox.style.display='block'; });
+closeBtn.addEventListener('click', () => { authBox.style.display='none'; });
+
+tabBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    tabBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const target = btn.getAttribute('data-tab');
+    tabContents.forEach(tc=>{ tc.classList.remove('active'); if(tc.id===target) tc.classList.add('active'); });
+  });
+});
+
+// Click outside closes popup
+window.addEventListener('click',(e)=>{ if(e.target==authBox){ authBox.style.display='none'; } });
+</script>
+
+    </body>
+</html>

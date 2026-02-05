@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RKDF University Ranchi</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        nav{
+            width: 100%;
+            background: #8A0303;   /* RKDF University Dark Red Theme */
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav .logo{
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul{
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li{
+            margin-left: 25px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover{
+            color: #FFD700; /* Golden Hover Effect */
+        }
+
+        /* About Section */
+        .about-section{
+            display: flex;
+            justify-content: space-between;
+            padding: 120px 60px 60px;
+            background: #f9f3f3;
+        }
+
+        .about-container{
+            width: 50%;
+        }
+
+        .about-container h1{
+            font-size: 34px;
+            color: #8A0303;
+            margin-bottom: 20px;
+            border-left: 6px solid #FFD700;
+            padding-left: 10px;
+        }
+
+        .about-container p{
+            margin-bottom: 20px;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .read-more{
+            padding: 10px 22px;
+            background: #8A0303;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .read-more:hover{
+            background: #b30606;
+        }
+
+        /* About Image */
+        .about-image img{
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            border: 3px solid #8A0303;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">RKDF UNIVERSITY RANCHI</div>
+        <ul>
+            <li><a href="project.html">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="course.html">Courses</a></li>
+            <li><a href="department.html">Departments</a></li>
+            <li><a href="contact us.html">Contact</a></li>
+            <li><a href="signup.html">Log in</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+
+        <div class="about-container">
+            <h1>About RKDF University Ranchi</h1>
+
+            <p>
+                RKDF University Ranchi is a renowned private university committed to 
+                providing high-quality education and skill-based learning. The university 
+                focuses on academic excellence, research, and holistic student development.
+            </p>
+
+            <p>
+                The campus offers modern facilities, experienced faculty members, 
+                state-of-the-art labs, and a supportive learning environment for students 
+                from all disciplines.
+            </p>
+
+            <button class="read-more">Read More</button>
+        </div>
+
+        <div class="about-image">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMSEhUSEhIVFhUVFRUYFxcXFxgYFxcXGBUYGBUVFxUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGhAQGy0lHx8tLS0tLS0tLSstKy0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSstLS0tLS0tLf/AABEIAKEBOgMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAEBQMGAAECBwj/xABHEAACAQIDBAcEBwYEBAcBAAABAgMAEQQSIQUxQVEGE2FxkaGxIjKBwQcjQnOy0fAUMzRSYnKCkuHxJKLC0hZTY3STs8M1/8QAGgEAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EACoRAAICAQMDAgYDAQAAAAAAAAABAhEDEiExBDJBBVETImFxgZEUoeHB/9oADAMBAAIRAxEAPwBdDFRKx0Z+x5bVvq6+u1o+KcH5AzHWslG9XWdVT1E/DYII66ENGCOpFjpOY1jF/V1rq6YGKtGKnrJeIXGOuSlHNFUTR1akQ00C5azLU5SuctVZNkVq1apstc2oCzhaMQ3QiwobLW1NqTVlKVHCrrurRiN91TxWvrRck92FgLAWpOTTHGmt2Cw+zratviafxPGFAYAnnbS5pQ+EUub6C+luVYxyKTdo2licUqYIjMdFFDzwkHWnsqxxLdbE0vfDkqXbS50FVHIufBLxtbLdi3qq6MFEInYa4c2qMnWYYcy/6b4uj6jJxH97HCw8xRl4wBcgd++gWxDsLFtBuA0oCYV5+X1S+xHpYvR3zkl+g7E7RiX3bt5Dzo/BIskQl3Xvv4EG3qKqs1WPY38Kml9ZL/8AyNUdN1uSeSpvZl9X6fix4XKC3Rkig2tv40b+w3juNSN4oMb+VGftZy2B1Ohr2JatqPAg476hdlozA4oodDYcf1wodhWgKuSUlTJUmnaJ5jmkuDe9P9m7KuLgkHS9IMJEWbT1tVu2SpUWtXH1UnGNJnb0cFOVyRpBctGeFLsVhym48DTLEyBZgeYIpdtEFnyi/bXPju/odeWqfumLIZbA9u/nUkSBka4Gbh2CjnwltCDu38qGy2OW1r8T61060+Dl0NciqOBs3sjWiOpm/wDLNWdcGka3RGvzPrQLTSX4VP8AI1cL9lfxdC3f6OOpvw15VzJhqbOg0tvrll4Mtu3hWCyM6HiQlaCtCOj549dK4yVspmDhuDrFUghqYJXQWhyDSQPGKiMdGZK5MdCkJxAWjqNo6OaOuGStFIylAXtHUZio9o6jMdaKZjLGAlK4KUcY64aOrUzJ4wPLWFaJ6ujcNsiV/djNuZ0HnSlljFXJjhhnN1FWKctdhjarGnRsjV2A7Br50bhdiwgXy3Nz72tceT1LDHjc78XpPUS3e33KvhexSfE0dHC54AfH5U+fCk3yLcDkN1R4LBAuqNIitKmeNb3ZlHvEDja48RXn5fUZy7VX9nrYfSoQXztv+hDPhxe51oOZ/aHePWrBst8NOs0oZ+rw8jZywKiSNUJYruI9sMu/7J51U9l4lpQJmUKHdmRQLZYy3sA/CuOeac+5nfjwY8fbFIOmGlK8RTbEtS2SOs0bA8KaHvoWcUXIbXFCSUwAZlqz9Gwpw4W98rSA/Fs2vLQikPV110bx/V4l4ifZkNh2ON3jqPCqin4InXDLK+zmtmG4mg2SxsabvKw0G7lQZiJNzX0fTZ3kgpM+S6zp1iyOMQK1Zlol4bVwUrpUjiaaNYd8rAjhTePabqLk9wpUoorC4fOd9ZZFF7yN8MpraJ1LjnLAtvG6io8eMwJ17qZz7OSVANA+mvrS+XYpUGxuRuI3GuZZMUtnsdbxZou1uMExCORc6W8a7kw6s4blw/OkhgkTdrbyovD4i+lZyxVvFm0c17SQ7nlJSy7+QqvnZ8v83nTaP2QTflQj4oXOh3nlWeK43pNcumdaiWE+NTPLpY1FEtq24uabVsVtIiIrpYjUiJRCb91NyoSjYJ1dZko54wd1RFaSmDgDZawpRBSuctVZLiDMlRlKYRYV30VSe4fOmEHRyQ6sQo8T5VLzwhyxx6ac+1FbKVpYSxsASeQF6vGH6Nwrq13PabDwFHwxImihVAHAAVhP1CK7VZ0w9Lk+50UfD9HJ3+zlHNjby300wfRJN8jlrcBoPzp0+1oy5jU3ZQhItuEhYJ45W8KTbR6QMj4eOIwqZ5VH1rnMRf2gsagliVU2NwASL1yz67NLh19jsx+nYI8q/uMI9lxRe5GoPPefE1tsQirqRcK7W42Q+34XHjQ21JgHOZrKWgUXNhfrSW38bAVXttdIYXEghJlc4TEAJErSHO7otjkBt7SkfA8jXM25btnbGMYqoqh5ip1utwfbliReAbOAxI7lufhUODxh62ZCYVWMIFyMZWBeRlBkGUBT7PugnfS6TDYmSbBgR5UwyZy7MLPKYDGoyA5tCxve1BjZs8ufNiUjVypy4SNY1JVy2YyNmLEkk3FjuNIY2nclcS2IdY4klkMbxysjx5Y1U57W1N2IGvvd1IMJtmFcXhXQtIsGzcpCXdgzmKy9pstHJ0XwxLF4hIWk6wmUmQ5rAXu5J3AadgrvaiWlygaBF+dAFb2eJ12fJAsah50dG6wlcgd3JOgNzZ91EjC9XCL71VR4WFNRHUO1V+pI5lfWgBSTeoxHc1MiaVwWtTAVbTX6239I+dD5a3tLacIYlpUHC17nTsGtJsT0mhX3QzdwsP8AmosBuTaq9jG+sYjQ3vp60JiOk7toiKveS3patYbEGS5b3uNa4ZLUZ5Fsen7Gx3XRJIRrubvGjfn8acz4EBQykG/Ds4VU+iT2hA5lvG9WbDOWGUndurp6XLpm4pnD12FSxqdbnc2zwUzrfupS8dPyxK2oLqtTpXqY8jV2eLlxJ1QsWKp0iI1FH4eMG6kagaa0SYVC6Ak05ZvAodPtZFg8YLi+8W/2pw9mAI36aVX5cMVtb/aiMFIw3k1hkxp/MjpxZXH5ZD0YYEHXf+rUkxuBWJgbaHiOB7qNwuN4UXI0ZH1gB7DWEXLG9zokoZI7clXxcxW4DXBoPrTT3aAh3Itrnfv9aD/Yo+ddsMka3RwZMctWzLFLhweyhMlHSHSoctcMWz0JpESpUqrUsWHZvdBP650dDslj7xA8zUzyxjyy4YZy4QutWljLaAE91P4dlxjeM3f+W6jFQAaADurnl1aXajpj0TfcyvRbJc77KO3U+Apps/ZSKbt7R7QLeFFmtg2rnl1E5bWdMOmxw3oIXsqPFTqiM7H2VUse4C59K4ZqB21A8mHlRdWZCAOfZWR0Jb0U/a/0hyg3hjQAGwD3Jc+1oSCAu5d1/e30123tuFJghlGcSKCi+27exIyqEUFrkrwGuU8qpOH2N1uMigQ55BLG8tjmEEMcgd+sYaBmK5FG/wA7eivtRUxMqrh3yKF62ZVUAyZbgE6F7KRrra/DWnt4v8mmbSpUq/H+8iDBjEFppcPg5C07QyKZ2EKj6mwBBu1lINxluC/fZpsTYUsUxmneN2/Z4oVCIRly3LnMxN7k8huqx4OdJEEkbBlbcw3HW3yreWlZkJNqbJgLriHiEkie5mZsoI3HITkDa+9a9LW6R4SG6CWKwderjhGZstlLDq0vxz8BoDQXSPbuEkl6qQLiAkmQwPESQzKVujHRhfeDceFFwdJNnYeMFpoMPvHV3QOCCbjq0ud5O4cafAjMPtHEOMkeGnc52BknyQLcEC9veK63Fl1ynWoOi2zWgw0UT2zKtmtqMxJJsbC4uaSbQ+l/BpcRJNLvsVXIveTIQR4VU9ofS9OdIMNFH2uzSHwGUDzosD18C1JdrTIrs8joi6aswUaDtrxTH9NsfPfPinAP2Y7Rj/kAPiTSWRixzMSzcybnxOtKxnsWO6bYGPQTdYf/AE1Lf83u+dVraP0iK2kcBI/rYDyUH1qkYKdUcM8YkUb0YkA/EVrHTq7lkjEan7AJIHcTSsBzjOmGKfcyoP6V18WvSXFY2WT35HbvYkeG6oCa5vRYGWrqJ8rBrBrEGzC6m3AjiDXF6kWBzuVvCgCfa+0+vdW6qOIKLARi2l9L8/AV1h3ykHx7qXYmMqdRYivQsB0DLKpknAuAbKtzqL7yflVRdcCYw6Lt9R3OfQH51YopdzeNKcHstcKnVqzMLk3a176cgNNKKgk1tzpxyNZNSFLGpQ0sseDsT7W6rFhMFh5F0UD466VWdj5WsGNgN9WrDRoB7NelmnqSabPIwYtMnGSWwNithoFOS9+fGpDsRcoIuD699FtPbjXUO0FOl6w+Jlrk6fh4b4EmIwRUai/Kw1pTiRr7tjz3eNW7EyqbailG1hm0Uabz8q6MOV3ujl6jCktmV0OVJsa4edjxNSSJY1ERXopJnlttbEWciuOtrtxUeWtEkZtsvsWzifeYDsGvnRkGBReF+061OBXE+KjjF5JFQf1MB618xLLKXLPrY4YR4QQorsCqxtDpxhIftlz2DKPFreV6qu0vpUO6JFHbYsfFrDyNZakbKLPVLUux228PF78yg8gczf5Vua8P2p04xM18zm3IsSP8q2HlVfxO25DvkPcNB4Cp1PwOvc9q2r9IkEd8iFjzdgg+A1J8BVp2XixNDHMAQJEVwDyYA/OvlibHct5/Wte6yfSVs7DxKkbvNkRVAjQ29lQB7T5RbThVR+onXgvyC9dca8c2l9M8mow+FReTSsXP+RctvE1Vds9PtpzIHOLVEOmSEojDvA+s86diPoeWWKIFmMcYJuzHKgJ5km1z215N0u6XYZMbJLHiFa0BWIwkSr1p0LPY5Qcvs87fA15NiJ3kOaR2dv5nYu3+ZiTULUaqCj0fYn0pDB4QYePDGUjOSZGCoMxJuAoYka6g276UYn6U9oarC8cCfZVEDZexTLmsOzhwtVUwmPlhv1cjJmFjY6Edo3UI1F2AVtLas+IYvNK8jMbkseO7cNBuG4UEBW6kTDu25SaVhRLHjgImjMMTEnSQqesXuYEefnQTU0h2HM32Ld+nrUe1NlNCqliDc2sO4/lRaAAiNS5qadHsArgsyg68fyqxw4ALuUDuAHpQBTo8LI25GPw+ZohNjzHgB3n8quSYcbq7/Zuw/rsoGVSPo+ftP4D5miodhoNbX79fLdVj/ZuOgrMnKkArhwCruUW7qmOG4W0pgFArljpu0p0Kyhbdh+sP9o9K9rwf7qPtRPwivHtqC8h04D0r2HZ37mL7qP8AAK0SJZFi47ilBa3eKeyik20I7G/Oomq3Ki/Ay2didQeDaHvqz4XF2FjVBwuItca8xbn2VZ9nYjOgJBB3EG1/I16PSyU46WeZ1sXCSmhxNjb6UGZddK5tXNq7YwSPPlOTNyTk8TUbyseJrvLWslWqRm9TBWWoytFmOuGjq1IzcQRlqPJRhStdXV6idBVsV9J+JOYDKAykWsBa/Fbag9pJqo4vbbyEkzMtzuv6uNT8aDwuwJpDYnvsN3xprD0URdZXA72+VfL6GfXahPKxHtZgb8bg3qANK3uqT5etPZMPh0cZfdUWuLC5PHWpoNpxKfZTOe25HlRSCxNDsad+FqYYbokzMAxY3BPIaW/OmZ29PayKEHYAPzNBTTTSG7uT8SfWnsIYwdGcLH+8kS/K+Y1NO+AVcvVl/hbwbeKTpgyd7H08hUwwii2n67zT3EJdo4RCSYbgfyk5vBgPXxpTNA6sMyEX3XG/uNXJkHdWlwoaaBCAQXLEHiFjY+pFCWzYXwVbq2J0X5+l6nj2XK32bd+nrV3wOzRM7KpC2BI0094ADThvrWL2TNFqUuP5l1H5j4is/mqx2ipJsE3GZx8KPh2HEN9zRJY5uywrpn7amwMjwUS7kHx19alhkGtuZ9TXKYeRvdRz3KfWoerZPZZSptuO+nQrDOupB0jbMEH9x8h+dOMTGyWDDeLjxI3/AApRtQaqL7h56XHlVQW4Nh/ROH6s/wBxqwCLupZ0WCrCCzAXZjrc/apvNtDDpb6wk/0oR4XAq2BiRX/Rrp8Od+tDv0igX3Y5GPayj0vQ83Se+iQIDzJZj4aUrQDFoxxrQwjE+wrH4UqG2cU3url/tjA8yDUck+Mf3pH/AM9vIGj8BZYBs9hvAF+DED460PiY0RdZY78gQx8AaQjZcras4+JJNTR7HtvfwFvnTp+xOpFe2xEBIQDmFhrYjyNetbL/AHEP3Uf4BXlm2cORJYXIyjU16psn+Hh+6j/AK0XAHUgoDFxXBFMZBQkooqwuisuxU9oP+1WTYeKuRyYedJdrQfaHxqHZGKIbLftHeP15UYZvHMnNBZINF/yVsJXWCcSIGHHyPEUQE7K9bWeJ8OnQLlreSisgrmSMcKNQ9AIy1wUorJWslPUToBDHWslFmOtdVT1i0HipxM7b3tfeBetrhSfeZj8belFxpajYcMze6jHuUn0rxNJ9CB4DZyFxdQbXY310UZj5A1O+GAkYAbrLp2CxPiDT7Y2w5y1zEwHsj2tPeZQw1/pz0RhOikzHNIypfU72NzqdBp50bBuV0QgXFqwoOyryvQyPKbyOWI0NgADzt/rRWD6OwxqAVV2G9mFydeRvalaCjz9BwGp7PyogbLmci0Tn/C35V6PBGqaKAvYq2qU/H0o1Do88XYE5P7phzuRp26mt4rZYhxaAPmywSMdLWLOirpc8Feruy2zHW+4aaX7/AAqnY4k4nEsSDljgj05+25/+xaG/lYq3CejUWsht/KvqT8qemlvR1LRk83PkAB6GmlXDZGT5Fsmy4mcuY1J46b+226/bUiQIvuqq9wA9KKYb/wBc6garpCOJDoe41VekUD9bmBzDSy8QLE+HstVok/L1qtY3Gjr89rFDYi4ubKxuR+rWqMnA48gJnlxMgDA5RdrEaKN54a8vjSTHRDN7JJHA2PPd28Ktq7QzxTTAWYABbjSwHsj4kt49lIsfiJSiSE6DUa99tOelTFLksa7Jw98LhxzX8TX+dFYnZMVxdbm3M249ta2SCsOFS1yIYj5A01xYu1uIA5UopWKTFUeAjBH1a7+QPCpOqtuFqLLZSL248/yodsSOR8K1+xBz1Roea4Nuy9GxvmHLXsoecAP8PzoA7ij0F+VbKCgcbOQ1lNhYbvXWs2ZISxuSdPmKbi6sSYo2uPrT3L6V6Pskf8PD91H+EV5xthvrD3L+EV6Psb+Gg+6j/AKhGxkjWIB3kE+BH5ioJBRE6+0vZf0qB6pEsVbUnRFu+gOnjVZ68Zro18puKedKIc0Df3J+Nb1Tv3UhX+UkHtFRPkpcHrPQrGByU/nGYa8t4/XKrh+x91eL7H26cG8UjA5DKutt6uCrW52uG+Br2qHFKwDCRSpFwQdCO+uiM3RyzxrVwRvhO3yqB1G7lR8bBhcEMOYII8qikiB1FaRn7mMsfsLnjrnJR+Tsrl4q11mTxgWStZKKyVvIKesWg8+2RiY4b5oCMzXuCHt2C4BAp4m3IHFs+TUXDgpb4kW86QpEDrUpw9+PDjXlUz2LLlC4KgqQb5mBBuNFybx9/f4VqEHW/P4V5X0nxL4bI0KsjMSCymwsB7thx3eBpj0W2/jHjzvMtr6Kyhu8k6HzpDPRHtashXQmkEe35Bo8SP2o1j2ey350XD0jh3Pnj/uQ2/zLcedADc9x/XxqMrW8Pjo5PckRh/SwPpW5AbE9hoAXYuayd7fr0qjRy3/aJP8AzMU4+CBY/wD8zVy2y5yoADxY8eX51T9j4SRsNGBG5Y53YBSSGdmYgi2h9o6dlPwIseyo8uHU3A0J1ud7HXTvojrQMua+vIaet64hhvEFLpHlVQesYJuGuh13itmCIWLY3DabgrlmPYFC6mtk1Ri07NySpuBPde3AcLUNIR+jeiW2bhybviNHByt+zyEW01zNbmLVLhcJhB72Il36ZVUhhwP2rd1FrwFPyIcbi8imyt3ndv5Ag+FU/FyMxLNvOviPyr0XbcuzVidmE0gj1K58pPIeytxrxtwqrttvC2AXZo3EqJZp2321y+zvsKynbLjQLstyYnBXMuUADTU5tBfeN58e+hNsbOP7GrjQxxSFgdDvY/OrXiHSwCxRxACxWMELexN7Ek+dKdvH/hJxzRl/zG3zqtNJCi7bGeEjsYV5RoPBDXWJNpX/AMPkoqWJfrVHIf8AR/rUGKv1rnKx15HkKICkB4yTX4fOhSLkVH0imxIQRxGRFkJLZSFLAACxNwbdl6rkexsU3tAuQp1zSaX4X1qviJbCULLhh2sDrbWoS6tJlzxg2+06LwvvYgVWcNsWccI/ix/7a2+wZLliy8L2Um3x0qFlvwVo+o6xiFXKm11JB3HUGx1413s/3j3fOmZ2OG3twG4f61DNs4x6pdhbW9ufAVtqVUZ1uVLbTHrTY8F/DXqWxT/w0H3Mf4BXlW1m+ta4O4eOm8d169S2E3/CwfdR/hFZmxNONRpff8O2g8YNBa+hB08/KlW3OkPUyFQoYqRvNveU6+Ro5cUJEa28aEdtuFUiWDbYiLRMB2HwYH5VVdtYItKcg9ppFXxjZv8Apq6y0lxkFpEbgZE+BEci/MVUo2hJ0IcTs+X9mKtl9hg8eoPPMvma5faDnCNAJiQ9myk8VIYWXh7opzhHvnjPBnt3A2t4mkuC2Gqm5LBrm9rW3kaaUNBZffoW2qGhlw7HVGDr/aw18x516OGAryfoLs+PC4pHRmGa6Nc6ENuHZqBXq+WqittzGfOxpjeo2FTBKk6iq1JE6WwIpWslFtFXGSnrFoPMo6nWho2qcGuQ7RN0ut1Fid53cd41Hn8bUdsLDCPDxrb7IOvbr86VdKjmMcV7F2X51ZkFgAKmPkp+DhhpUQiBB369p9KJNRO1VySV3aYMUwZcQIBlLF+qjZr3sAGZcy3F9x4U+6JYuGYfXYydyzWFyyKOVigG/TfpVR6aYkDS+pAFtNwJN91+PPnU2wIysSg8r+OtKMbY26R6tD0YiDXaSZxfQPM5UfAEaVROguyosRjcWXTNFESFQ6qczsASp32CedWvo3t/2DFKdVUlGPEAXynt00pP9D4zR4qSxBaYLr/Smb/rpNUxrdF/hhRFCqiqBuCgADuArpNfh+t1bItWILCgCvdIG+tA5L6k0mxGBWSxNwRqCpsdfX40z2w15m7LDyH50OKAFGJ2LeKWMEDrfeI0NyLZr7t3ZrSvaGCs/tro2RSAjtfK6sSGCZT7K871bbUq2fjHfETITdIiMmm4sq5tf8Jp2yXFE2yoUkayCM94Btra9tOdVfpDJeMr/NLGthu9qdRV1eBWsWUEjcSNR3HhS7G7AiktYqpDowBvclWDAizC9iLm96blaEo0cQfvj8fkK4m2ggYjXQkbuRoxMEytm9644b94PHupJj8NZ2zIRcneOfKnCiJJgHSja6qYxlY6PutbevM0Bh+ksaxshQ6m47xbS3z7KWdMowrRhQBdWJt30n2ndVjGUD2b6cfYTU+fjUS7ilwPf/Ex3CJfi5/7az/xC7DLlUa8CT3Xqomam2xVzLu+1+VJKij0dsY4GluHD/WhYsfJI2RGu2psF5C53iiVmzWjQZid3bxNgy24U82VslUIkIGe2hAtYEaqQK0ciFD3PLNtMeta++y30sd1enbA/hIPuk/CK6230fgxI9tbPwddG+PP41Ns/DdVFHGTfIirfnYWvSsspHSrAt+0M+gUhNdN6hrjUjmKKw+1kjRma9mbQAWawGvqeNWrEQgkEgXG6qt0wwpdUI4MfAqR6kU1tuJhTbRDxF0/lvY791xelexNoPKzhjcalbjcLi1vGs2a/VxPmU2VBvUi9gb621ofZ208MraXBNhmOb43J4bqtS4IaINuBrS6m+UkcNOtW3lRWysE0Vwz5gbEb7g8d9GbSwYlRgDYshUHv1HmK7Wqa3sVkvCvXtmOJIkcHQqD27q8ZxwvE4/ob0qw/Rr0ojghfDzS5ipLLbMSAdGUlu2iTEo2eoBRWyKW7I20uIYhVIte5PPke2mpFSOiPJXHV1PasosKPENj7USdc6H+5eIP5dtNAa8sHXYSW49lxvH2WHMcwf1rV42Vt+OaMtuZRdl46cuYrKzdoFZ+sxypxSR2P+FVCjwsfjVszVUdglZMU8oXKEjIFxYnPIzFjbjqR8KtOelFbBJ7kjNQ8r10zULM9WSVDpS2adUv7xXu5W7T+dPMJoBSTHqGxSnNc2JI/lykqFOu/S/xFO4TpRAJE+Jnyxu3JW9KsP0OzocIyXPWGR3N/tDRbjuy1TtuSWgftFvEip+i8pihhZDlYDMCO0k/Om1bEnSPaWrRpZsDbC4hOAce8vzHZTWs2qKKhjTeV/7j5G1cqa5ka5J5knxNboGdikXRwHrMSx4zG3cCbfKngpH0RN43f+eVjp8KBD8Utma+MjXXSJ27NTamQNKozfGt/TAvm5NAxyKywOh1rVbpAKdt7FwsqjrkUe0BmynNqdACuouare0/ozR9YZ2S24MMw9Qas/SF/ZhH82IhHmfypsWtegR4njegmNjYAxgqSBmBuADb2iN4GvC5qwdHthmJVj9lpjmvrIL6ltL2A0A8K9D2VKWhjYkklFJJ36ip2iF72FxuPHlvpgAbI2YI1BI9ohSQdcrZbHKfiaZGsvXJNAGmqJ67cm2mtQO/PT9c6aERyUDiBejJDQUxq0Ji7aKXjcc1YeRqh4rBn2SN/VKx7Tmyn5VfsVqCOYPpVVaIrlUixEDX7w4O+qlGyU6JthzSqeqkGg3G4uNL27RamnGluIJVyRa5JYfCLL6+tZsvFyyBXdUCstxYm+u64NX4on6jWwIIO46UtwuHyFi2QasPdUMxYkizndwPwpgDSHAiV52zurRdaUsbXUn3CPZ1U3A41M+Bw5PSth4mKHZz+2S7m4AYBzroAVOu4006M7dykpPOoXLdQ59tfaOjPex0sOeleWYueXBuA6BspHtHVdPQ8D/vQ+PxXX3cIRlJuQDl0uR7W6+tZay9J9B4TasEpyxzIx5BgT4Ublr5z2fBJ1jMkqq8T3IZrCy/aALDNyt486bR9LpLC4QmwuQTYniQM9VHfkl/QRdM90Xe/oKS9HP4j4H8JrKysvJsu0t/R335P7V9Wp7WVlaIg5ah5qysoApOC/ipf7n/ABVZYq3WU48CYD0h/cHvHrRexv3MX3a+grKyqXIvBauh38Uv9r+lX9tx7jWVlZz5KjwUwVJWVlSUZwpH0M/hf8R9FrKygQ/SlWF/jZvukrKygY4ra1lZSAV7f34f/wBzH6NTaXce4+lbrKYAuyP3EX3afhFF1lZSAw1o1lZQBxUMlbrKYgCPce+oJqysq4ksAmpRtPcf7X9KysrbwQB4r954/gWutifuIvu19BWqygkZCkHRX97D96v4TW6ypkVE76SfvJfvX/FJTCP/APlv/dJ+GsrK5Z935Ozpu78CTaHvyf4/xCn+B/dp/Yv4RW6ytkcz5P/Z" alt="RKDF University Ranchi">
+        </div>
+
+    </section>
+
+</body>
+</html>
